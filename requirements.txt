@@ -1,0 +1,4 @@
+streamlit>=1.50
+google-genai>=1.0
+pandas>=2.0
+gspread>=6.0

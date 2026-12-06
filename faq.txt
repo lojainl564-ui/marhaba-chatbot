@@ -1,0 +1,68 @@
+# TechNova — Knowledge Base / قاعدة المعرفة
+# Edit this file to change what the chatbot knows. عدّلي هذا الملف لتغيير معلومات الشات بوت.
+
+## About the company / عن الشركة
+- TechNova is an IT services company based in Riyadh, Saudi Arabia, founded in 2018.
+- تك نوفا شركة خدمات تقنية معلومات مقرها الرياض، تأسست عام 2018.
+- Services: website development, mobile apps, cloud hosting, IT support contracts, cybersecurity assessments, CRM setup.
+- الخدمات: تطوير المواقع، تطبيقات الجوال، الاستضافة السحابية، عقود الدعم الفني، تقييم الأمن السيبراني، إعداد أنظمة CRM.
+
+## Working hours / ساعات العمل
+- Office: Sunday–Thursday, 9:00 AM – 6:00 PM (Riyadh time). Closed Friday and Saturday.
+- المكتب: من الأحد إلى الخميس، 9 صباحاً – 6 مساءً. مغلق الجمعة والسبت.
+- Chatbot support is available 24/7. Urgent technical support (Premium plan only) is available 24/7 by phone.
+- الشات بوت متاح على مدار الساعة. الدعم الطارئ متاح 24/7 عبر الهاتف لعملاء الباقة المميزة فقط.
+
+## Contact / التواصل
+- Phone: 920000000 | Email: support@technova.example | Location: King Fahd Road, Riyadh.
+- الهاتف: 920000000 | البريد: support@technova.example | الموقع: طريق الملك فهد، الرياض.
+
+## Pricing / الأسعار (starting prices, excluding 15% VAT)
+- Company website: from 4,500 SAR. | موقع شركة: يبدأ من 4,500 ريال.
+- E-commerce store: from 9,000 SAR. | متجر إلكتروني: يبدأ من 9,000 ريال.
+- Mobile app (iOS + Android): from 25,000 SAR. | تطبيق جوال: يبدأ من 25,000 ريال.
+- Cloud hosting: from 150 SAR/month. | الاستضافة السحابية: تبدأ من 150 ريال شهرياً.
+- IT support plans: Basic 1,200 SAR/month, Premium 2,500 SAR/month.
+- باقات الدعم الفني: الأساسية 1,200 ريال شهرياً، المميزة 2,500 ريال شهرياً.
+- Final quotations depend on project scope and are sent within 2 working days.
+- عرض السعر النهائي يعتمد على نطاق المشروع ويُرسل خلال يومي عمل.
+
+## Support plans / باقات الدعم
+- Basic: email and chat support, response within 8 working hours, 1 on-site visit per month.
+- الأساسية: دعم عبر البريد والمحادثة، استجابة خلال 8 ساعات عمل، زيارة ميدانية واحدة شهرياً.
+- Premium: 24/7 phone support, response within 2 hours, unlimited remote support, 4 on-site visits per month.
+- المميزة: دعم هاتفي 24/7، استجابة خلال ساعتين، دعم عن بُعد غير محدود، 4 زيارات ميدانية شهرياً.
+
+## Project timeline / مدة التنفيذ
+- Company website: 2–4 weeks. E-commerce: 4–8 weeks. Mobile app: 8–16 weeks.
+- موقع الشركة: 2–4 أسابيع. المتجر: 4–8 أسابيع. التطبيق: 8–16 أسبوعاً.
+
+## Payment / الدفع
+- Accepted: mada, Visa, Mastercard, Apple Pay, bank transfer, SADAD.
+- طرق الدفع: مدى، فيزا، ماستركارد، Apple Pay، التحويل البنكي، سداد.
+- Projects: 50% on signing, 50% on delivery. Subscriptions are billed monthly.
+- المشاريع: 50% عند التوقيع و50% عند التسليم. الاشتراكات تُدفع شهرياً.
+
+## Warranty & changes / الضمان والتعديلات
+- All projects include 3 months free technical warranty after delivery (bug fixes).
+- جميع المشاريع تشمل ضماناً فنياً مجانياً 3 أشهر بعد التسليم لإصلاح الأخطاء.
+- Two rounds of free design changes are included before approval. Extra changes are quoted separately.
+- تشمل جولتين مجانيتين من تعديلات التصميم قبل الاعتماد، والتعديلات الإضافية تُسعَّر منفصلة.
+
+## Cancellation & refunds / الإلغاء والاسترجاع
+- Hosting and support subscriptions can be cancelled with 30 days notice.
+- يمكن إلغاء اشتراكات الاستضافة والدعم بإشعار مسبق 30 يوماً.
+- The project down payment is refundable only if cancelled before work starts.
+- الدفعة المقدمة قابلة للاسترجاع فقط إذا تم الإلغاء قبل بدء العمل.
+
+## Common technical issues / مشاكل تقنية شائعة
+- Website is down: check your internet, clear browser cache, then try another device. If still down, open a support ticket.
+- الموقع لا يعمل: تحقق من الإنترنت، امسح ذاكرة المتصفح، جرّب جهازاً آخر. إذا استمرت المشكلة افتح طلب دعم.
+- Forgot control-panel password: use "Forgot password" on the login page; the reset link expires in 30 minutes.
+- نسيت كلمة مرور لوحة التحكم: استخدم "نسيت كلمة المرور" في صفحة الدخول، والرابط صالح 30 دقيقة.
+- Email not receiving: check the spam folder and mailbox storage (max 10 GB per mailbox).
+- البريد لا يستقبل رسائل: تحقق من مجلد الرسائل غير المرغوبة ومساحة الصندوق (الحد 10 جيجابايت).
+
+## Privacy / الخصوصية
+- Customer data is stored in data centers inside Saudi Arabia and handled per the Personal Data Protection Law (PDPL).
+- تُحفظ بيانات العملاء في مراكز بيانات داخل المملكة وفق نظام حماية البيانات الشخصية.
