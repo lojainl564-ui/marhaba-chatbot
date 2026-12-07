@@ -26,7 +26,7 @@ import streamlit as st
 # Configuration
 # ---------------------------------------------------------------------------
 APP_DIR = Path(__file__).parent
-DB_PATH = APP_DIR / "marhaba.db"
+DB_PATH = Path("/tmp/marhaba.db")
 FAQ_PATH = APP_DIR / "faq.txt"
 COMPANY_NAME = "TechNova"
 HISTORY_MESSAGES = 10          # how many past messages are sent to the model (context)
