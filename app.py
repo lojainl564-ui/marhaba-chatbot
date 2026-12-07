@@ -55,7 +55,7 @@ ADMIN_PASSWORD = get_setting("ADMIN_PASSWORD", "admin123")
 _db_lock = threading.Lock()
 
 
-@st.cache_resource
+
 def get_db() -> sqlite3.Connection:
     conn = sqlite3.connect(DB_PATH, check_same_thread=False)
     conn.executescript(
